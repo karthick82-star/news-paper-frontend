@@ -1,0 +1,85 @@
+body{
+font-family: Roboto;
+margin:0;
+padding:0;
+}
+
+.bg-container{
+background-image:url("https://d2clawv67efefq.cloudfront.net/ccbp-static-website/newsbg.png");
+background-size:cover;
+background-position:center;
+height:100vh;
+display:flex;
+justify-content:center;   /* horizontal center */
+align-items:center;       /* vertical center */
+padding:10px;
+}
+
+.card{
+background-color:#ffffff;
+width:615px;
+border-radius:8px;
+padding:20px;
+box-shadow:0px 4px 10px rgba(0,0,0,0.1);
+}
+
+.small-text{
+font-size:12px;
+color:#7b8794;
+margin-bottom:5px;
+}
+
+.heading{
+color:#323f4b;
+font-size:20px;
+margin-bottom:10px;
+}
+
+.description{
+color:#7b8794;
+font-size:14px;
+margin-bottom:20px;
+}
+
+.button{
+background-color:#323f4b;
+color:#ffffff;
+border:none;
+padding:10px 18px;
+border-radius:6px;
+cursor:pointer;
+}
+
+/* Mobile */
+@media (max-width:600px){
+.card{
+width:90%;
+padding:15px;
+}
+
+.heading{
+font-size:18px;
+}
+
+.description{
+font-size:13px;
+}
+}
+
+/* Tablet */
+@media (min-width:601px) and (max-width:800px){
+.card{
+width:80%;
+}
+
+.heading{
+font-size:19px;
+}
+}
+
+/* PC */
+@media (min-width:801px){
+.card{
+width:650px;
+}
+}
